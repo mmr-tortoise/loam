@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.version.1.9.0.schema.json
+# ─────────────────────────────────────────────────────────────────────
+# WinGet Version Manifest for loam
+#
+# Directory in winget-pkgs:
+#   manifests/s/mmr-tortoise/loam/{{VERSION}}/
+#
+# File name: mmr-tortoise.loam.yaml
+# ─────────────────────────────────────────────────────────────────────
+PackageIdentifier: mmr-tortoise.loam
+PackageVersion: "{{VERSION}}"
+DefaultLocale: en-US
+ManifestType: version
+ManifestVersion: 1.9.0
