@@ -3,7 +3,7 @@ module github.com/mmr-tortoise/loam
 go 1.25.0
 
 require (
-	github.com/docker/docker v27.5.1+incompatible
+	github.com/docker/docker v28.0.0+incompatible
 	github.com/spf13/cobra v1.10.2
 	github.com/stretchr/testify v1.11.1
 	github.com/tidwall/jsonc v0.3.2
